@@ -1,0 +1,45 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  gap: 20px;
+  display: flex;
+}
+main section {
+  height: 100%;
+  flex-grow: 1;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border: none;
+  cursor: pointer;
+  transition: 0.7s;
+}
+main section:hover {
+  flex-grow: 3;
+}
+main section:nth-child(1) {
+  background-image: url(https://img.freepik.com/free-photo/portrait-smiling-beautiful-brunette-woman-cute-dress-red-lips-flowers-background-concept-professional-photossesion-modern-greenhouse_7502-8441.jpg?semt=ais_hybrid&w=740&q=80);
+}
+main section:nth-child(2) {
+  background-image: url(https://images.unsplash.com/photo-1729101143873-d80050bae219?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW5kaWFucyUyMGdpcmx8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000);
+}
+main section:nth-child(3) {
+  background-image: url(https://img.freepik.com/free-photo/beautiful-girl-stands-park_8353-5084.jpg?semt=ais_hybrid&w=740&q=80);
+}
+main section:nth-child(4) {
+  background-image: url(https://mastdp.com/images/beautiful-girl/2024/08/beautiful%20girl.webp);
+}
+main section:nth-child(5) {
+  background-image: url(https://img.freepik.com/free-photo/smiling-girl-with-american-flag-tree_23-2147824398.jpg?semt=ais_hybrid&w=740&q=80);
+}/*# sourceMappingURL=style.css.map */
